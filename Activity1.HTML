@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<h1>pet adoption profile</h1>
+<p>click the button to view a pet avaliable for adoption</p>
+<button onclick="showprofile()">view pet</button>
+div class="card" id="card">
+<h2>biscuit</h2>
+<div id="output"></div>
+</div>
+<script>
+function display(val){
+    if(val===null)  return "<span class ='badge-empty'>not avaliable</span>";
+if(val===undefined)  return "<span class ='badge-empty'>not provided</span>";
+if(val===true)  return "<span class ='badge-yes'>yes</span>";
+if(val===false)  return "<span class ='badge-no'>no</span>";
+return val;
+}
+function showprofile(){
+    const petname = "biscuit";
+    const age = 3;
+    let breed = "golden retiever";
+    let mood = "playful & friendly";
+    let owner = null;
+    let vaccination = null;
+    let rescuestory;
+}
+
+</script>
+</body>
+</html>
